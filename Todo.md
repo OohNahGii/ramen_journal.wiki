@@ -4,3 +4,4 @@
 * 'notes' to be returned in array format (DONE)
 * construct full URL for 'image' field before returning
 * Return formatted date (DONE)
+* Split up Entries vs MockEntries (DONE)
