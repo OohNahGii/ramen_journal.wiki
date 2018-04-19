@@ -3,3 +3,4 @@
 * 'image' to have its own db (id, entry_id, image_type, image_url) (DONE)
 * 'notes' to be returned in array format (DONE)
 * construct full URL for 'image' field before returning
+* Return formatted date
