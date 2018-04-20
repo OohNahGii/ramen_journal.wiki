@@ -1,4 +1,4 @@
-* Redis integration, ie. cache support
+* Redis integration, ie. cache support (DONE)
 * For now just have /entries endpoint return all list entries (DONE)
 * 'image' to have its own db (id, entry_id, image_type, image_url) (DONE)
 * 'notes' to be returned in array format (DONE)
