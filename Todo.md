@@ -5,3 +5,5 @@
 * construct full URL for 'image' field before returning
 * Return formatted date (DONE)
 * Split up Entries vs MockEntries (DONE)
+* Handle timeouts and dropped connections to db/cache
+* Thread pooling for db
