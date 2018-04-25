@@ -6,4 +6,5 @@
 * Return formatted date (DONE)
 * Split up Entries vs MockEntries (DONE)
 * Handle timeouts and dropped connections to db/cache
+* More robust error handling
 * Thread pooling for db
